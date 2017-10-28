@@ -1,0 +1,1 @@
+2017-10-28 - Tried on Sierra v10.12.6 and only blacks the screen out.
